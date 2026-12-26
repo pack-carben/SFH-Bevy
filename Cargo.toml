@@ -1,0 +1,14 @@
+[package]
+name = "sfh-arena"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+bevy = { version = "=0.15.3", default-features = false, features = ["bevy_winit","bevy_sprite","bevy_text","default_font","png","bevy_audio","mp3","multi_threaded","x11"] }
+
+[profile.dev]
+debug = 0
+incremental = false
+
